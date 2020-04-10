@@ -2,7 +2,7 @@
 
 ## 問A: Poor
 
-*問題 => https://atcoder.jp/contests/abc154/tasks/abc155_a
+*問題 => https://atcoder.jp/contests/abc155/tasks/abc155_a
 
 *コード => https://github.com/showma0734/atcoder_beginner155/blob/master/A.rb
 
